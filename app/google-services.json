@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "660279682635",
+    "project_id": "missing-marks-appeal",
+    "storage_bucket": "missing-marks-appeal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:660279682635:android:1e29be7da988df07b10fce",
+        "android_client_info": {
+          "package_name": "com.example.gradefix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDr7oEkgRCKg6xwjliw8KYhSxESmawP9Hc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

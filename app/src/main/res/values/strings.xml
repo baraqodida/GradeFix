@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">GradeFix</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="Password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="Email">Email</string>
+    <string name="Sign_up">Sign Up</string>
+    <string name="Confirm_password">Confirm Password</string>
+    <string name="PAssword">Password</string>
+    <string name="emaiL">Email</string>
+    <string name="sign_UP">Sign Up</string>
+    <string name="confirm_Password">Confirm Password</string>
+    <string name="passWord">Password</string>
+    <string name="eMail">Email</string>
+    <string name="logiN">Login</string>
+    <string name="sign_uP">Sign Up</string>
+    <string name="lecturer_portal">Lecturer Portal</string>
+    <string name="lOgin">Login</string>
+    <string name="paSsword">Password</string>
+    <string name="emaIl">Email</string>
+    <string name="lecturer_login">Lecturer Login</string>
+    <string name="LOGIN">Login</string>
+    <string name="SIGN_up">Sign Up</string>
+    <string name="select_your_role">Select Your Role</string>
+    <string name="student">Student</string>
+    <string name="lecturer">Lecturer</string>
+</resources>

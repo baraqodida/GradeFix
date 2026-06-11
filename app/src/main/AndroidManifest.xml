@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/gradefixlogo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/gradefixlogo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GradeFix"
+        tools:targetApi="31">
+
+        <!-- Firebase Cloud Messaging Service -->
+        <service
+            android:name=".service.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- Welcome Screen as Launcher (No theme set here since layout handles it) -->
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Previously Launcher - now a normal activity -->
+        <activity android:name=".RoleSelectionActivity" android:exported="true" />
+
+        <!-- Main Activity -->
+        <activity android:name=".MainActivity" android:exported="true" />
+
+        <!-- Student Activities -->
+        <activity android:name=".StudentAuthActivity" android:exported="true" />
+        <activity android:name=".StudentSignupActivity" android:exported="true" />
+        <activity android:name=".StudentLoginActivity" android:exported="true" />
+        <activity android:name=".StudentDashboardActivity" android:exported="true" />
+        <activity android:name=".AppealMissingMarksActivity" android:exported="true" />
+        <activity android:name=".TrackAppealStatusActivity" android:exported="true" />
+        <activity android:name=".ViewYourAppealsActivity" android:exported="true" />
+        <activity android:name=".NotificationActivity" android:exported="true" />
+        <activity android:name=".UploadEvidenceCardActivity" android:exported="true" />
+
+        <!-- Lecturer Activities -->
+        <activity android:name=".LecturerAuthActivity" android:exported="true" />
+        <activity android:name=".LecturerSignupActivity" android:exported="true" />
+        <activity android:name=".LecturerLoginActivity" android:exported="true" />
+        <activity android:name=".LecturerDashboardActivity" android:exported="true" />
+        <activity android:name=".LecturerViewAppealsActivity" android:exported="true" />
+        <activity android:name=".LecturerVerifyAppealActivity" android:exported="true" />
+        <activity android:name=".LecturerAppealsListActivity" android:exported="true" />
+        <activity android:name=".AppealHistoryActivity" android:exported="true" />
+        <activity android:name=".LecturerNotificationActivity" android:exported="true" />
+        <activity android:name=".CheckEvidenceActivity" android:exported="true" />
+
+        <!-- Forgot Password Activity -->
+        <activity android:name=".ForgotPasswordActivity" android:exported="true" />
+
+    </application>
+
+</manifest>
